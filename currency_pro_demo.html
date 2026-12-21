@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111214">
+<title>CURRENCY PRO</title>
+<style>
+:root{color-scheme:dark;--bg:#101113;--panel:#1a1c20;--line:#303238;--muted:#92959d;--silver:#d8dbe0;--gold:#b89a68}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#34302a 0,#17181b 38%,#101113 75%);color:#f3f4f6;font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 16px env(safe-area-inset-bottom)}
+main{max-width:520px;margin:auto;padding:22px 0 36px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.brand{font-size:13px;letter-spacing:3px;font-weight:800}.sub{color:var(--muted);font-size:11px;letter-spacing:1.5px;margin-top:5px}.live{font-size:10px;color:#c5b18c;border:1px solid #62543e;border-radius:20px;padding:7px 10px}
+.hero{display:flex;align-items:center;gap:14px;padding:16px;background:linear-gradient(135deg,#242323,#17181b);border:1px solid #383638;border-radius:20px;margin-bottom:16px}
+.cat{width:82px;height:82px;flex:none;position:relative;background:linear-gradient(145deg,#493326,#211a17);border-radius:46% 46% 43% 43%;box-shadow:inset 0 0 18px #090909,0 8px 18px #0008}
+.ear{position:absolute;top:-9px;width:29px;height:34px;background:#3c2a22;clip-path:polygon(50% 0,100% 100%,0 100%)}.ear.l{left:3px;transform:rotate(-13deg)}.ear.r{right:3px;transform:rotate(13deg)}
+.eye{position:absolute;top:31px;width:10px;height:7px;border-radius:50%;background:#a6a65b;box-shadow:0 0 5px #a6a65b}.eye.l{left:20px}.eye.r{right:20px}.muzzle{position:absolute;top:43px;left:34px;width:14px;height:9px;border-bottom:2px solid #b5a092;border-radius:50%}.tie{position:absolute;bottom:2px;left:34px;width:15px;height:19px;background:#151619;clip-path:polygon(50% 0,100% 22%,68% 100%,32% 100%,0 22%)}
+.hero h1{font-size:18px;margin:0 0 5px}.hero p{margin:0;color:#aeb0b6;font-size:12px;line-height:1.5}
+.card{background:linear-gradient(150deg,#1d1f23,#17181b);border:1px solid var(--line);border-radius:18px;padding:17px;margin:13px 0}.section{font-size:11px;letter-spacing:1.7px;color:#aeb1b8;font-weight:700;margin-bottom:14px}.rate{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid #2b2d32}.rate:last-child{border:0;padding-bottom:0}.currency{font-weight:700}.desc{font-size:11px;color:var(--muted);margin-top:4px}.value{text-align:right;font-variant-numeric:tabular-nums;font-weight:650}.tag{font-size:10px;color:#c9b48c;margin-left:5px}.spread{display:flex;justify-content:space-between;color:#c9b48c;font-size:12px;padding-top:13px}
+label{display:block;color:#aeb1b8;font-size:11px;margin:12px 0 7px}input,select{width:100%;background:#101114;color:#f4f4f5;border:1px solid #383a40;border-radius:11px;padding:13px;font-size:16px;outline:none} .convertrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}.result{margin-top:14px;padding:14px;background:#111316;border-radius:12px;border:1px solid #34363c}.result small{color:var(--muted)}.result strong{display:block;font-size:22px;margin-top:5px;font-variant-numeric:tabular-nums}.note{font-size:11px;color:#858992;line-height:1.5;margin:12px 2px}.foot{text-align:center;color:#686c74;font-size:10px;letter-spacing:1px;margin-top:22px}
+button{background:#c2a779;color:#171513;border:0;border-radius:11px;padding:12px 14px;font-weight:750;width:100%;margin-top:12px}
+</style></head>
+<body><main>
+<div class="top"><div><div class="brand">CURRENCY PRO</div><div class="sub">PERSONAL EXCHANGE DESK</div></div><div class="live">DEMO MODE</div></div>
+<div class="hero"><div class="cat"><i class="ear l"></i><i class="ear r"></i><i class="eye l"></i><i class="eye r"></i><i class="muzzle"></i><i class="tie"></i></div><div><h1>Бакс · валютный контроль</h1><p>Курсы, разница Official / Blue<br>и конвертер в одном месте.</p></div></div>
+<section class="card"><div class="section">КУРСЫ ВАЛЮТ · ПРИМЕР</div>
+<div class="rate"><div><div class="currency">USD <span class="tag">Доллар США</span></div><div class="desc">Базовая валюта</div></div><div class="value">1.00 USD</div></div>
+<div class="rate"><div><div class="currency">RUB <span class="tag">Российский рубль</span></div><div class="desc">Демонстрационное значение</div></div><div class="value">90.00 RUB</div></div>
+<div class="rate"><div><div class="currency">ARS <span class="tag">Official</span></div><div class="desc">Официальный курс · пример</div></div><div class="value">1,000 ARS</div></div>
+<div class="rate"><div><div class="currency">ARS <span class="tag">Blue</span></div><div class="desc">Неформальный ориентир · пример</div></div><div class="value">1,200 ARS</div></div>
+<div class="spread"><span>Разница Blue к Official</span><strong>+20.0%</strong></div></section>
+<section class="card"><div class="section">КОНВЕРТЕР</div>
+<label for="amount">Сумма</label><input id="amount" type="number" inputmode="decimal" value="100" min="0" step="any">
+<div class="convertrow"><div><label for="from">Из</label><select id="from"><option>USD</option><option>RUB</option><option>ARS</option></select></div><div><label for="to">В</label><select id="to"><option>ARS</option><option>USD</option><option>RUB</option></select></div></div>
+<label for="arsrate">Какой курс ARS использовать</label><select id="arsrate"><option value="official">Official</option><option value="blue">Blue</option></select>
+<div class="result"><small>РЕЗУЛЬТАТ</small><strong id="output">100,000.00 ARS</strong></div>
+<p class="note">Это демонстрационные цифры, не реальные котировки. Не используйте их для обмена или финансовых решений. Подключение надёжных источников курсов — следующий этап.</p>
+</section>
+<div class="foot">CURRENCY PRO · БАКС СЛЕДИТ ЗА КУРСОМ</div>
+</main>
+<script>
+const rates={USD:1,RUB:90,ARS:1000};const blue=1200;
+const amount=document.querySelector('#amount'),from=document.querySelector('#from'),to=document.querySelector('#to'),mode=document.querySelector('#arsrate'),out=document.querySelector('#output');
+function calc(){let a=Number(amount.value)||0;let r={...rates,ARS:mode.value==='blue'?blue:rates.ARS};let usd=a/r[from.value];let result=usd*r[to.value];out.textContent=result.toLocaleString('ru-RU',{maximumFractionDigits:2})+' '+to.value;}
+[amount,from,to,mode].forEach(x=>x.addEventListener('input',calc));calc();
+</script></body></html>
